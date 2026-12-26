@@ -1,5 +1,6 @@
 -- Active: 1794335224343@@127.0.0.1@3306@it_help_desk
 -- Active: 1794335224343@@127.0.0.1@3306@it_help_desk-- Active: 1794335224343@@127.0.0.1@3306@it_help_desk-- Active: 1794335224343@@127.0.0.1@3306@it_help_desk-- Active: 1794335224343@@127.0.0.1@3306@mysql-- Active: 1794335224343@@127.0.0.1@3306@it_help_desk
+USE it_help_desk;
 
 INSERT INTO departments (name) VALUES
     ('Finance'),            -- 1
