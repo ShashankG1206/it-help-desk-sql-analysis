@@ -18,3 +18,10 @@
 | ticket_category_changes | Old and new category for each category change |
 
 A department has many users; a user can submit multiple tickets. Each ticket references one stored category and can have many status, assignment, communication and category-change events. A team has many technicians; teams can cover multiple categories and vice versa. An escalation references a specific assignment and destination team. Service targets are linked to categories with validity periods.
+
+During the development of our database, we realized that the original ERD did not provide a way to track changes in ticket categories. Although the tickets table stored the current category, updating it would overwrite the previous category information.
+
+To address this limitation, we introduced a new table called ticket_category_changes. This table records the ticket ID, previous category, new category and the timestamp of each change.
+
+Adding this table allowed us to preserve historical records, track ticket reclassification and analyze changes in support categories without losing existing information.
+As a result, our database evolved from 13 tables in the third-draft ERD to 14 tables in the final implementation.
